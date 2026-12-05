@@ -7,7 +7,7 @@ name = "Liberaforms"
 description.en = "Creat and manage simple Web Forms"
 description.fr = "Créer et gérer des formulaires Web simples"
 
-version = "4.11.2~ynh2"
+version = "4.11.2~ynh3"
 
 maintainers = ["eric_G"]
 
@@ -53,14 +53,14 @@ ram.runtime = "50M"
 
     [resources.sources.uv]
     in_subdir = true
-    amd64.url = "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-x86_64-unknown-linux-gnu.tar.gz"
-    amd64.sha256 = "0bc2e0afabc7791518b20545e54bc5dec8c401b4063ce4b5060133a73210f8ee"
-    arm64.url = "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-aarch64-unknown-linux-gnu.tar.gz"
-    arm64.sha256 = "33566e9a9736a658745e843cae59e9d749c46b370ec1a96394a1bbae4cfc64bc"
-    armhf.url = "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-armv7-unknown-linux-gnueabihf.tar.gz"
-    armhf.sha256 = "3fce28697e213d9b63e8132ead143d0f739549c09b6c5933e5b752cc158f7403"
-    i386.url = "https://github.com/astral-sh/uv/releases/download/0.13.12/uv-i686-unknown-linux-gnu.tar.gz"
-    i386.sha256 = "98903540af249f6f696be945d4af70505f0b6fadae83f3f63af0beeca8391c23"
+    amd64.url = "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-x86_64-unknown-linux-gnu.tar.gz"
+    amd64.sha256 = "f5721ccf97321af0b405ca7d615a830a332848e3dfb293bcd93e95c829ab37a9"
+    arm64.url = "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-aarch64-unknown-linux-gnu.tar.gz"
+    arm64.sha256 = "0fde2c32458c8679c6abfd391a99a3c313527d777859ac2331aa9882bff0aa9e"
+    armhf.url = "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-armv7-unknown-linux-gnueabihf.tar.gz"
+    armhf.sha256 = "bde03eac3f77f3928e684c146c48ba6f5baf815f5cef487144be6f802aec8126"
+    i386.url = "https://github.com/astral-sh/uv/releases/download/0.13.13/uv-i686-unknown-linux-gnu.tar.gz"
+    i386.sha256 = "c96b1fc37b938420bd31335f76a9830fd71555360c4300305be1cb74ff907548"
     
     autoupdate.strategy = "latest_github_release"
     autoupdate.upstream = "https://github.com/astral-sh/uv"
